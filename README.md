@@ -1,8 +1,79 @@
-# Braai-Platform Enterprise Ecosystem
+# Inflame
 
-The Braai-Platform is a full-stack web application developed to support a braai and fireplace business. It brings product browsing, customer enquiries, quotation requests, and custom installation requirements into one system.
+[![Customer website tests](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/public-website-tests.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/public-website-tests.yml)
+[![Staff admin tests](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/admin-tests.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/admin-tests.yml)
+[![Backend CI](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/backend-ci.yml)
 
-It consists of three main parts: a public website for customers, a administration dashboard for staff and a backend API. Each application has their specific responsibility. The backend connects the different parts and manages the core business rules, authentication, data access, and external services.
+![PostgreSQL on Supabase](https://img.shields.io/badge/PostgreSQL-Hosted%20on%20Supabase-4169E1?logo=postgresql&logoColor=white)
+![Redis cache on Upstash](https://img.shields.io/badge/Redis%20Cache-Hosted%20on%20Upstash-DC382D?logo=redis&logoColor=white)
+![Websites hosted on Vercel](https://img.shields.io/badge/Websites-Vercel-000000?logo=vercel&logoColor=white)
+![API hosted on Render](https://img.shields.io/badge/API-Render-000000?logo=render&logoColor=white)
+
+We built Inflame for a braai and fireplace business to connect the customer experience with day-to-day staff operations. Customers can explore the product catalogue and request quotes for custom installations. Staff use a separate admin website to manage products, customer enquiries, and quotes.
+
+A shared ASP.NET Core API connects both websites. It handles authentication, business rules, data access, and integrations with external services.
+
+## Preview
+
+### Customer website
+
+[Visit the Inflame customer website](https://inflame.co.za) to browse the catalogue.
+
+### Staff admin website
+
+These screenshots show how staff sign in, manage products, review enquiries, and maintain client and staff accounts.
+
+<details>
+<summary>Sign-in and verification</summary>
+
+![Staff sign-in](docs/screenshots/01-staff-sign-in.png)
+![Two-factor verification](docs/screenshots/02-two-factor-verification.png)
+
+</details>
+
+<details>
+<summary>Dashboard and system health</summary>
+
+![Dashboard overview](docs/screenshots/03-dashboard-overview.png)
+![Recent quotes and system health](docs/screenshots/04-recent-quotes-and-system-health.png)
+
+</details>
+
+<details>
+<summary>Product catalogue</summary>
+
+![Product catalogue](docs/screenshots/05-product-catalogue.png)
+![Add product](docs/screenshots/06-add-product.png)
+
+</details>
+
+<details>
+<summary>Lead management</summary>
+
+![Lead management](docs/screenshots/07-lead-management.png)
+![Lead details](docs/screenshots/08-lead-details.png)
+
+</details>
+
+<details>
+<summary>Client directory</summary>
+
+![Add client](docs/screenshots/09-add-client.png)
+
+</details>
+
+<details>
+<summary>Staff accounts and security</summary>
+
+![Staff accounts](docs/screenshots/10-staff-accounts.png)
+![Create staff account](docs/screenshots/11-create-staff-account.png)
+![Staff account details](docs/screenshots/12-staff-account-details.png)
+![Edit staff account](docs/screenshots/13-edit-staff-account.png)
+![Account security](docs/screenshots/14-account-security.png)
+
+</details>
+
+For a detailed walkthrough of both websites and how they work together, [watch the Inflame project presentation](#9-video-presentation).
 
 ---
 
@@ -437,3 +508,8 @@ This keeps the frontend communication with the backend structured and avoids exp
 # 11. AI Usage Declaration
 
 Generative AI tools were used during the development of the Inflame platform as learning and productivity aid. AI assisted in generating boilerplate code such as the files needed for each repository, optimizing methods and debugging. The core architecture, business logic, service usage/integration, and design choices are entirely original to my group. The AI-assisted code which was used was thoroughly reviewed, modified, and tested to ensure that we understood what was being done and that it met the requirements of our project scope. 
+
+---
+## Contributors
+
+Nafees Sampson, Matthew Bowes, Connor McClure, Leo Addinall and Thomas Newman.
