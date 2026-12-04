@@ -1,8 +1,8 @@
 # Inflame
 
-[![Customer website tests](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/public-website-tests.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/public-website-tests.yml)
-[![Staff admin tests](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/admin-tests.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/admin-tests.yml)
-[![Backend CI](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-Platform-Enterprise-Ecosystem/actions/workflows/backend-ci.yml)
+[![Customer website tests](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem/actions/workflows/public-website-tests.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem/actions/workflows/public-website-tests.yml)
+[![Staff admin tests](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem/actions/workflows/admin-tests.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem/actions/workflows/admin-tests.yml)
+[![Backend CI](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/nafsampson/Braai-and-Fireplace-Enterprise-Ecosystem/actions/workflows/backend-ci.yml)
 
 ![PostgreSQL on Supabase](https://img.shields.io/badge/PostgreSQL-Hosted%20on%20Supabase-4169E1?logo=postgresql&logoColor=white)
 ![Redis cache on Upstash](https://img.shields.io/badge/Redis%20Cache-Hosted%20on%20Upstash-DC382D?logo=redis&logoColor=white)
